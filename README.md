@@ -1,6 +1,6 @@
 # EffA-DETR
 
-Official implementation of **"An Efficient Aerial Detection Transformer via Query Candidate Knowledge Distillation and Uncertainty-Aware Decoding"**.
+Official implementation of **"EffA-DETR: Reconciling Accuracy with Computational Efficiency for Aerial Small Object Detection"**.
 
 ## Status: coming soon
 
